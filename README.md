@@ -51,6 +51,7 @@
 | Project | Status | About |
 | --- | --- | --- |
 | **Kexi** | 🟡 In Development | More details coming soon 👀 |
+| **DiskSense** | 🟡 In Development | More details coming soon 👀 |
 
 ---
 
